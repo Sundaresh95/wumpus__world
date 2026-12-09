@@ -1,6 +1,6 @@
 <h1>ExpNo 9: Solve Wumpus World Problem using Python demonstrating Inferences from Propositional Logic</h1> 
 <h1>Name: SUNDARESH K </h1>
-<h1>Register Number/Staff Id: 212225220111 </h1>
+<h1>Register Number: 212225220111 </h1>
 <H3>Aim:</H3>
 <p>
     To solve  Wumpus World Problem using Python demonstrating Inferences from Propositional Logic
